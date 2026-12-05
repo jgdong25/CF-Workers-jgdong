@@ -33,9 +33,6 @@ vless://3d6d0c85-9296-4b54-9db0-2a1454f56607@142.91.106.45:8880?encryption=none&
 tuic://CE1B617C-9715-4C05-9546-D0B0E79B08A2%3Ace1b617c-9715-4c05-9546-d0b0e79b08a2@23.95.32.92:39807?sni=www.bing.com&alpn=h3&allow_insecure=1&congestion_control=cubic#rn-dc3-%E7%BE%8E%E5%9B%BD
 anytls://0e63b628-2b1b-47f9-b42a-8b3445b0117e@185.85.242.170:21266?insecure=1&security=tls&type=tcp&headerType=none#anytls-uk-%E5%BE%B7%E5%9B%BD
 
-vless://4178cafb-4c6a-48e3-a71d-7c4e3131e817@23.95.243.91:55331?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.nazhumi.com&fp=chrome&pbk=4WJpsF4yQGsGW2w1j-VW5kvB0MXVZz8usxgM3HXMv2U&sid=da6239be&type=tcp&headerType=none#ServerHost-LA-vless-reality
-vless://4178cafb-4c6a-48e3-a71d-7c4e3131e817@[2607:9d00:2000:56::c89c:323e]:55331?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.nazhumi.com&fp=chrome&pbk=4WJpsF4yQGsGW2w1j-VW5kvB0MXVZz8usxgM3HXMv2U&sid=da6239be&type=tcp&headerType=none#ServerHost-LA-vless-reality-IPv6
-
 `
 
 //请将机场订阅链接填入上方
