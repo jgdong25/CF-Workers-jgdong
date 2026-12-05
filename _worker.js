@@ -29,7 +29,6 @@ hysteria2://e3384d9c-101c-47e0-b56d-af7513c82987@107.172.97.4:34415?sni=www.bing
 tuic://e3384d9c-101c-47e0-b56d-af7513c82987%3Ae3384d9c-101c-47e0-b56d-af7513c82987@107.172.97.4:34414?sni=www.bing.com&alpn=h3&allow_insecure=1&congestion_control=bbr#US-HostPapa
 
 vless://7bd180e8-1142-4387-93f5-03e8d750a896@www.shopify.com:443?encryption=none&security=tls&sni=wasmer.jgdong25.ggff.net&fp=chrome&type=ws&host=wasmer.jgdong25.ggff.net&path=%2F7bd180e8#%E6%96%B0%E5%8A%A0%E5%9D%A1-Hetzner
-vless://3d6d0c85-9296-4b54-9db0-2a1454f56607@142.91.106.45:8880?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.nazhumi.com&fp=chrome&pbk=cej7pYQVmEdFfznvVJzAOPnr8NlSTfr0V7eBqlwQYgw&sid=09ea482289d35791&type=tcp&headerType=none#JP-Leaseweb_%E6%97%A5%E6%9C%AC
 tuic://CE1B617C-9715-4C05-9546-D0B0E79B08A2%3Ace1b617c-9715-4c05-9546-d0b0e79b08a2@23.95.32.92:39807?sni=www.bing.com&alpn=h3&allow_insecure=1&congestion_control=cubic#rn-dc3-%E7%BE%8E%E5%9B%BD
 anytls://0e63b628-2b1b-47f9-b42a-8b3445b0117e@185.85.242.170:21266?insecure=1&security=tls&type=tcp&headerType=none#anytls-uk-%E5%BE%B7%E5%9B%BD
 
